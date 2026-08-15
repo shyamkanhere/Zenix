@@ -1,0 +1,363 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0b0b;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: rgba(15, 15, 15, 0.95) !important;
+    border-bottom: 1px solid #242424;
+    padding: 15px 35px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    backdrop-filter: blur(10px);
+}
+
+
+/* Zenix Logo */
+
+.navbar-brand {
+    color: #4dff91 !important;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    transition: 0.3s ease;
+}
+
+.navbar-brand:hover {
+    color: #7affad !important;
+    transform: scale(1.04);
+}
+
+
+/* Navigation */
+
+.navbar-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    color: #dcdcdc !important;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    margin: 0 8px;
+
+    position: relative;
+
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #4dff91 !important;
+}
+
+
+/* Active link */
+
+.nav-link.active {
+    color: #4dff91 !important;
+}
+
+
+/* Underline animation */
+
+.nav-link::after {
+    content: "";
+
+    position: absolute;
+
+    left: 8px;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: #4dff91;
+
+    transition: 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: calc(100% - 16px);
+}
+
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-btn {
+    background: #4dff91;
+
+    color: #07100b;
+
+    border: none;
+
+    padding: 10px 25px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.login-btn:hover {
+    background: #75ffad;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 0 20px rgba(77, 255, 145, 0.35);
+}
+
+
+/* =========================
+   HAMBURGER
+========================= */
+
+.navbar-toggler {
+    border: 1px solid #4dff91 !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 2px rgba(77, 255, 145, 0.2) !important;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+h1 {
+    text-align: center;
+
+    margin-top: 55px;
+    margin-bottom: 8px;
+
+    font-size: 48px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: white;
+}
+
+
+/* Subtitle */
+
+.subtitle {
+    text-align: center;
+
+    color: #929292;
+
+    font-size: 17px;
+
+    margin-bottom: 50px;
+}
+
+
+/* =========================
+   CATEGORY CONTAINER
+========================= */
+
+/*
+   Bootstrap also has a .container class.
+   These rules override it for your cards.
+*/
+
+.container {
+    max-width: 1350px !important;
+
+    margin: auto;
+
+    padding: 0 30px 60px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 28px;
+}
+
+
+/* =========================
+   CATEGORY CARD
+========================= */
+
+.card {
+    display: block;
+
+    background: #181818;
+
+    border: 1px solid #252525;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    text-decoration: none;
+
+    color: white;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+
+/* Card hover */
+
+.card:hover {
+    transform: translateY(-8px);
+
+    border-color: #4dff91;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.65),
+        0 0 15px rgba(77, 255, 145, 0.08);
+}
+
+
+/* =========================
+   CARD IMAGE
+========================= */
+
+.card img {
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* Image zoom */
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   CARD TITLE
+========================= */
+
+.card-title {
+    background: #181818;
+
+    text-align: center;
+
+    padding: 18px 10px;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    color: #ffffff;
+
+    transition: 0.3s ease;
+}
+
+.card:hover .card-title {
+    color: #4dff91;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+
+/* Laptop / tablet */
+
+@media (max-width: 1000px) {
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 12px 20px;
+    }
+
+    h1 {
+        font-size: 36px;
+        margin-top: 35px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+        margin-bottom: 35px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+
+        padding: 0 20px 40px;
+
+        gap: 22px;
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+    .nav-link {
+        margin: 5px 0;
+    }
+
+    .login-btn {
+        margin-top: 10px;
+    }
+
+}
