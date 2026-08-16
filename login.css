@@ -1,0 +1,237 @@
+
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    background: #0b0b0b;
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+
+/* =========================
+   MAIN AUTH CONTAINER
+========================= */
+
+.auth-container {
+    width: 100%;
+    max-width: 500px;
+
+    background: #151515;
+
+    border: 1px solid #292929;
+    border-radius: 20px;
+
+    padding: 40px;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.6),
+        0 0 25px rgba(77, 255, 145, 0.05);
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.auth-title {
+    text-align: center;
+
+    color: #4dff91;
+
+    font-size: 36px;
+    font-weight: 700;
+
+    margin-bottom: 8px;
+}
+
+.auth-subtitle {
+    text-align: center;
+
+    color: #888;
+
+    font-size: 14px;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   FORM SECTION
+========================= */
+
+.form-section {
+    margin-bottom: 30px;
+}
+
+.form-section h2 {
+    font-size: 20px;
+
+    margin-bottom: 20px;
+
+    color: white;
+}
+
+
+/* =========================
+   LABELS
+========================= */
+
+label {
+    display: block;
+
+    color: #d5d5d5;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    margin-bottom: 7px;
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+input {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    margin-bottom: 18px;
+
+    background: #202020;
+
+    color: white;
+
+    border: 1px solid #333;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    transition: 0.3s ease;
+}
+
+input::placeholder {
+    color: #777;
+}
+
+input:focus {
+    border-color: #4dff91;
+
+    box-shadow:
+        0 0 0 3px rgba(77, 255, 145, 0.08);
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.auth-btn {
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #4dff91;
+
+    color: #07100b;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.auth-btn:hover {
+    background: #75ffad;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(77, 255, 145, 0.2);
+}
+
+.auth-btn:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.divider {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 30px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+
+    flex: 1;
+
+    height: 1px;
+
+    background: #333;
+}
+
+.divider span {
+    color: #777;
+
+    font-size: 13px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .auth-container {
+        padding: 30px 22px;
+    }
+
+    .auth-title {
+        font-size: 30px;
+    }
+}
+
